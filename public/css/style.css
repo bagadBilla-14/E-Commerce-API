@@ -1,0 +1,62 @@
+:root{--bg:#fafaf8;--ink:#000;--mut:#6f6f69;--line:#dcdcd5;--r:16px}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid #6a5cff;outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.nav{display:flex;align-items:center;gap:22px;padding:18px 20px;max-width:1120px;margin:0 auto;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;letter-spacing:.14em;font-size:19px}
+.links{display:flex;gap:18px;color:var(--mut);flex:1}
+.links a:hover{color:var(--ink)}
+.icon b{background:var(--ink);color:#fff;border-radius:99px;padding:1px 8px;font-size:12px;margin-left:4px}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:11px 22px;font:inherit;font-weight:600;cursor:pointer;text-align:center}
+.btn:disabled,.btn.off{opacity:.4;pointer-events:none}
+.btn.sm{padding:7px 14px;font-size:13px}
+.btn.wide{display:block;width:100%;margin-top:16px}
+.hero{padding:56px 0 36px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(44px,9vw,108px);font-weight:500;letter-spacing:-.045em;line-height:1}
+.hero p{color:var(--mut);margin-top:14px;max-width:440px}
+.pill{display:inline-block;width:1.7em;height:.5em;vertical-align:middle;border-radius:6px;background:linear-gradient(110deg,#000 0 22%,#6a5cff 45%,#ff5ea3 75%,#ffb36b)}
+.bar{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:22px 0}
+input{font:inherit;padding:12px 18px;border:1px solid var(--line);border-radius:99px;background:#fff;min-width:240px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:inherit;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 16px;cursor:pointer;text-transform:capitalize}
+.chip.on{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:60px}
+.card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.ph{aspect-ratio:1;display:grid;place-items:center;background:linear-gradient(135deg,hsl(var(--h) 85% 78%),hsl(calc(var(--h) + 50) 80% 58%))}
+.ph span{font-size:72px;font-weight:700;color:#fff;mix-blend-mode:overlay}
+.ph.sm{width:84px;border-radius:12px;flex:none}
+.ph.sm span{font-size:30px}
+.info{padding:16px 18px 20px}
+.info h3{font-size:18px;font-weight:600;letter-spacing:-.02em}
+.info p{font-size:13px;min-height:40px;margin:4px 0 12px}
+.row,.r{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mut{color:var(--mut)}
+.h{font-size:40px;font-weight:600;letter-spacing:-.03em;margin:36px 0 22px}
+.split{display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start;margin-bottom:60px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.panel h2{margin-bottom:12px}
+.line{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.line:last-child{border:0}
+.orow:hover{background:var(--bg)}
+.grow{flex:1}
+.right{text-align:right}
+.qty{display:flex;gap:12px;align-items:center;margin-top:8px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--ink);background:none;cursor:pointer}
+.link{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;font:inherit}
+.sum .r{padding:6px 0}
+.sum .tot{border-top:1px solid var(--line);margin-top:8px;padding-top:14px;font-weight:700;font-size:19px}
+.badge{padding:3px 12px;border-radius:99px;font-size:12px;font-weight:600;text-transform:capitalize;background:#eee}
+.badge.paid,.badge.delivered{background:#d9f7c5}
+.badge.shipped{background:#d6e6ff}
+.badge.pending{background:#fff0c2}
+.badge.cancelled{background:#ffd9d9}
+.err{color:#c0262d;font-size:13px;margin-top:10px}
+.authbox{max-width:380px;margin:70px auto}
+.authbox h1{font-size:36px;font-weight:600;letter-spacing:-.03em;margin-bottom:20px}
+.authbox form{display:grid;gap:12px;margin-bottom:16px}
+.authbox input{width:100%}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 22px;border-radius:99px;z-index:9}
+@media(max-width:760px){.split{grid-template-columns:1fr}.nav{gap:12px;padding:14px 20px}.links{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
